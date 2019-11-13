@@ -1,2 +1,2 @@
-[[playing notes]]  
+[[voices and notes]]  
 [[using grid/arc]]
