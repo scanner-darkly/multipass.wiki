@@ -5,7 +5,7 @@ Typically a multipass app will produce some notes. How these notes will be outpu
 
 #### Setting CV and gate outputs directly
 
-To set CV and gate outputs directly use [the outputs functions](https://github.com/scanner-darkly/multipass/blob/master/interface.h#L91). The main two functions are:
+To set CV and gate outputs directly use [the outputs functions](https://github.com/scanner-darkly/multipass/blob/main/interface.h#L91). The main two functions are:
 
 `void set_cv(uint8_t output, int16_t value)`  
 `void set_gate(uint8_t output, uint8_t on)`
@@ -18,7 +18,7 @@ For voltage value range -16383..16383 range is mapped to -10V.._10V range. Pleas
 
 #### Sending I2C commands directly
 
-Multipass currently supports [Telexi, Telexo, ER-301 and Just Friends I2C commands](https://github.com/scanner-darkly/multipass/blob/master/interface.h#L153). Each device has its own specific set of commands, so you can do things like choose a waveform on Telexo, for instance, but all of them with the exception of Telexi have functions for updating CVs and gates. 
+Multipass currently supports [Telexi, Telexo, ER-301 and Just Friends I2C commands](https://github.com/scanner-darkly/multipass/blob/main/interface.h#L153). Each device has its own specific set of commands, so you can do things like choose a waveform on Telexo, for instance, but all of them with the exception of Telexi have functions for updating CVs and gates. 
 
 In order to use these functions you will need to set multipass to act as an I2C leader:
 
@@ -36,7 +36,7 @@ Mapping a voice is very simple:
 
 `map_voice(uint8_t voice, uint8_t device, uint8_t output, uint8_t on)`
 
-Calling this function will map the specified [device](https://github.com/scanner-darkly/multipass/blob/master/interface.h#L21) output to the specified voice. Example:
+Calling this function will map the specified [device](https://github.com/scanner-darkly/multipass/blob/main/interface.h#L21) output to the specified voice. Example:
 
 `map_voice(0, VOICE_TXO_NOTE, 0, 1);`
 
